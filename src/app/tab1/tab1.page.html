@@ -1,0 +1,75 @@
+<ion-header>
+  <ion-toolbar color="dark">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/menu"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Novo Chamado</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <ion-card class="form-card ion-no-margin">
+    <ion-card-header>
+      <ion-card-title style="font-size: 1.1em; color: var(--ion-color-medium);">
+        Abrir Chamado Técnico
+      </ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+
+      <ion-list lines="none">
+        <ion-item class="custom-input">
+          <ion-label position="stacked">Solicitante *</ion-label>
+          <ion-input [(ngModel)]="solicitante" type="text" placeholder="Nome do solicitante"></ion-input>
+        </ion-item>
+
+        <ion-item class="custom-input">
+          <ion-label position="stacked">Título *</ion-label>
+          <ion-input [(ngModel)]="titulo" type="text" placeholder="Ex: Computador não liga"></ion-input>
+        </ion-item>
+
+        <ion-item class="custom-input">
+          <ion-label position="stacked">Descrição</ion-label>
+          <ion-textarea [(ngModel)]="descricao" rows="3" placeholder="Descreva o problema..."></ion-textarea>
+        </ion-item>
+
+        <ion-item class="custom-input">
+          <ion-label position="stacked">Setor *</ion-label>
+          <ion-select [(ngModel)]="setor" placeholder="Selecione o setor">
+            <ion-select-option value="TI">TI</ion-select-option>
+            <ion-select-option value="RH">RH</ion-select-option>
+            <ion-select-option value="Financeiro">Financeiro</ion-select-option>
+            <ion-select-option value="Comercial">Comercial</ion-select-option>
+            <ion-select-option value="Operações">Operações</ion-select-option>
+          </ion-select>
+        </ion-item>
+
+        <ion-item class="custom-input">
+          <ion-label position="stacked">Prioridade *</ion-label>
+          <ion-select [(ngModel)]="prioridade" placeholder="Selecione a prioridade">
+            <ion-select-option value="Baixa">Baixa</ion-select-option>
+            <ion-select-option value="Média">Média</ion-select-option>
+            <ion-select-option value="Alta">Alta</ion-select-option>
+          </ion-select>
+        </ion-item>
+
+        <ion-item class="custom-input">
+          <ion-label position="stacked">Técnico Responsável *</ion-label>
+          <ion-input [(ngModel)]="tecnicoResponsavel" type="text" placeholder="Nome do técnico"></ion-input>
+        </ion-item>
+
+        <ion-item class="custom-input">
+          <ion-label position="stacked">Data do Chamado *</ion-label>
+          <ion-input [(ngModel)]="dataAbertura" type="date"></ion-input>
+        </ion-item>
+      </ion-list>
+
+      <div class="ion-padding-top">
+        <ion-button color="dark" expand="block" (click)="salvar()" class="save-button">
+          <ion-icon slot="start" name="add-circle-outline"></ion-icon>
+          Abrir Chamado
+        </ion-button>
+      </div>
+
+    </ion-card-content>
+  </ion-card>
+</ion-content>

@@ -1,0 +1,89 @@
+ion-content {
+  --background: #1e1e1e;
+}
+
+.dashboard-card {
+  background: #2a2a2a;
+  margin-bottom: 16px;
+  border-radius: 16px;
+  border: 2px solid #050505;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.dashboard-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.dashboard-icon {
+  font-size: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.andamento-card .dashboard-icon {
+  background: rgba(var(--ion-color-warning-rgb), 0.15);
+}
+
+.finalizado-card .dashboard-icon {
+  background: rgba(var(--ion-color-success-rgb), 0.15);
+}
+
+.alta-card .dashboard-icon {
+  background: rgba(var(--ion-color-danger-rgb), 0.15);
+}
+
+.media-card .dashboard-icon {
+  background: rgba(var(--ion-color-warning-rgb), 0.15);
+}
+
+.baixa-card .dashboard-icon {
+  background: rgba(var(--ion-color-success-rgb), 0.15);
+}
+
+.dashboard-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-label {
+  font-size: 0.9em;
+  color: #bbbbbb;
+  font-weight: 500;
+}
+
+.dashboard-value {
+  font-size: 2em;
+  font-weight: 700;
+  color: #f4f5f8;
+}
+
+.color-aberto {
+  color: var(--ion-color-primary);
+}
+
+.color-andamento {
+  color: var(--ion-color-warning);
+}
+
+.color-finalizado {
+  color: var(--ion-color-success);
+}
+
+.color-alta {
+  color: var(--ion-color-danger);
+}
+
+.color-media {
+  color: var(--ion-color-warning);
+}
+
+.color-baixa {
+  color: var(--ion-color-success);
+}

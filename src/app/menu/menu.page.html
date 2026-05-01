@@ -1,0 +1,39 @@
+<ion-header>
+  <ion-toolbar color="dark">
+    <ion-title>Menu Principal</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <div class="menu-grid">
+    <ion-card class="menu-card" (click)="navigate('/tabs/tab1')">
+      <ion-icon name="add-circle-outline" color="primary"></ion-icon>
+      <h3>Novo Chamado</h3>
+    </ion-card>
+
+    <ion-card class="menu-card" (click)="navigate('/tabs/tab2')">
+      <ion-icon name="list-outline" color="secondary"></ion-icon>
+      <h3>Listagem</h3>
+    </ion-card>
+
+    <ion-card class="menu-card" (click)="navigate('/tabs/tab3')">
+      <ion-icon name="stats-chart-outline" color="success"></ion-icon>
+      <h3>Resumo</h3>
+    </ion-card>
+
+    <ion-card class="menu-card" (click)="navigate('/tecnico')">
+      <ion-icon name="person-add-outline" color="tertiary"></ion-icon>
+      <h3>Técnicos</h3>
+    </ion-card>
+
+    <ion-card class="menu-card" (click)="navigate('/sobre')">
+      <ion-icon name="information-circle-outline" color="warning"></ion-icon>
+      <h3>Sobre</h3>
+    </ion-card>
+
+    <ion-card class="menu-card" (click)="logout()">
+      <ion-icon name="log-out-outline" color="danger"></ion-icon>
+      <h3>Sair</h3>
+    </ion-card>
+  </div>
+</ion-content>

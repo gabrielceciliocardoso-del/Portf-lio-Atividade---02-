@@ -1,0 +1,135 @@
+ion-content {
+  --background: #1e1e1e;
+}
+
+.chamado-card {
+  background: #2a2a2a;
+  margin-bottom: 16px;
+  border-left: 6px solid var(--ion-color-primary);
+  border-radius: 16px;
+  border-top: 2px solid #050505;
+  border-right: 2px solid #050505;
+  border-bottom: 2px solid #050505;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+
+  &::after {
+    content: '';
+    display: block;
+    height: 1px;
+    background: #3a3a3a;
+    margin: 0 16px;
+  }
+
+  ion-card-title {
+    color: #f4f5f8 !important;
+  }
+  
+  ion-card-subtitle {
+    color: #bbbbbb !important;
+  }
+
+  p {
+    color: #dddddd;
+  }
+}
+
+.chamado-card.status-andamento {
+  border-left-color: var(--ion-color-warning);
+}
+
+.chamado-card.status-finalizado {
+  border-left-color: var(--ion-color-success);
+}
+
+.card-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.data-info {
+  font-size: 0.85em;
+  color: #aaaaaa;
+  margin: 4px 0;
+
+  ion-icon {
+    vertical-align: middle;
+    margin-right: 4px;
+  }
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.divider-bottom {
+  height: 2px;
+  background: #333333;
+  margin: 24px 16px;
+  border-radius: 2px;
+}
+
+.detalhes-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.header-detalhe {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  
+  h2 {
+    margin: 0;
+    color: #f4f5f8;
+    font-weight: bold;
+    font-size: 1.5em;
+  }
+}
+
+.lista-detalhes {
+  background: transparent;
+  margin-bottom: 32px;
+
+  ion-item {
+    --background: #2a2a2a;
+    --color: #f4f5f8;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #333;
+    --padding-start: 16px;
+    
+    ion-icon {
+      color: var(--ion-color-primary);
+    }
+    
+    h3 {
+      font-size: 0.85em;
+      color: #aaaaaa;
+      margin-bottom: 4px;
+    }
+    
+    p {
+      font-size: 1em;
+      color: #f4f5f8;
+    }
+  }
+}
+
+.action-buttons-modal {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  ion-button {
+    margin: 0;
+    --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    font-weight: bold;
+  }
+}

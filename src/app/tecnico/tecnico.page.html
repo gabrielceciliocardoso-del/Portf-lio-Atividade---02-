@@ -1,0 +1,91 @@
+<ion-header>
+  <ion-toolbar color="dark">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/menu"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Cadastro de Técnico</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <ion-card class="form-card ion-no-margin">
+    <ion-card-header>
+      <ion-card-title style="font-size: 1.1em; color: var(--ion-color-medium);">
+        Novo Técnico
+      </ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ion-list lines="none">
+        <ion-item class="custom-input">
+          <ion-label position="stacked">Nome Completo *</ion-label>
+          <ion-input [(ngModel)]="nome" type="text" placeholder="Nome do técnico"></ion-input>
+        </ion-item>
+        <ion-item class="custom-input">
+          <ion-label position="stacked">Especialidade *</ion-label>
+          <ion-input [(ngModel)]="especialidade" type="text" placeholder="Ex: Redes, Hardware, etc."></ion-input>
+        </ion-item>
+        <ion-item class="custom-input">
+          <ion-label position="stacked">Telefone *</ion-label>
+          <ion-input [(ngModel)]="telefone" type="tel" placeholder="(11) 99999-9999"></ion-input>
+        </ion-item>
+        <ion-item class="custom-input">
+          <ion-label position="stacked">Situação *</ion-label>
+          <ion-select [(ngModel)]="situacao" placeholder="Selecione a situação">
+            <ion-select-option value="Ativo">Ativo</ion-select-option>
+            <ion-select-option value="Inativo">Inativo</ion-select-option>
+            <ion-select-option value="Férias">Férias</ion-select-option>
+          </ion-select>
+        </ion-item>
+      </ion-list>
+      <div class="ion-padding-top">
+        <ion-button color="primary" expand="block" class="save-button" (click)="salvar()">
+          <ion-icon slot="start" name="save-outline"></ion-icon>
+          Salvar Técnico
+        </ion-button>
+
+        <ion-button color="primary" expand="block" class="save-button" style="margin-top: 16px;" (click)="abrirModalListagem()">
+          <ion-icon slot="start" name="list-outline"></ion-icon>
+          Ver Técnicos Cadastrados
+        </ion-button>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- MODAL DE LISTAGEM DE TÉCNICOS -->
+  <ion-modal [isOpen]="modalListagemAberto" (didDismiss)="fecharModalListagem()" initialBreakpoint="0.75" [breakpoints]="[0, 0.75, 1]">
+    <ng-template>
+      <ion-header>
+        <ion-toolbar color="dark">
+          <ion-title>Técnicos Cadastrados</ion-title>
+          <ion-buttons slot="end">
+            <ion-button (click)="fecharModalListagem()">Fechar</ion-button>
+          </ion-buttons>
+        </ion-toolbar>
+      </ion-header>
+      <ion-content class="ion-padding" style="--background: #1e1e1e;">
+        <ion-list style="background: transparent;">
+          <ion-item *ngFor="let tec of tecnicosCadastrados" style="--background: #2a2a2a; --color: #fff; margin-bottom: 12px; border-radius: 8px;">
+            <ion-icon name="person-circle-outline" slot="start" color="primary" style="font-size: 32px;"></ion-icon>
+            <ion-label>
+              <h2 style="color: #fff; font-weight: bold;">{{ tec.nome }}</h2>
+              <p style="color: #aaa;">{{ tec.especialidade }} | {{ tec.telefone }}</p>
+            </ion-label>
+            <div slot="end" style="display: flex; align-items: center; gap: 8px;">
+              <ion-badge [color]="tec.situacao === 'Ativo' ? 'success' : (tec.situacao === 'Inativo' ? 'danger' : 'warning')">
+                {{ tec.situacao }}
+              </ion-badge>
+              <ion-button fill="clear" color="danger" (click)="excluirTecnico(tec.id)" style="margin: 0; padding: 0;">
+                <ion-icon slot="icon-only" name="trash-outline"></ion-icon>
+              </ion-button>
+            </div>
+          </ion-item>
+        </ion-list>
+        
+        <div *ngIf="tecnicosCadastrados.length === 0" class="ion-text-center ion-padding" style="color: #aaa;">
+          <ion-icon name="people-outline" style="font-size: 48px;"></ion-icon>
+          <p>Nenhum técnico cadastrado ainda.</p>
+        </div>
+      </ion-content>
+    </ng-template>
+  </ion-modal>
+</ion-content>

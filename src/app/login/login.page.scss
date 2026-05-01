@@ -1,0 +1,78 @@
+ion-content {
+  --background: #1e1e1e;
+}
+
+.login-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.logo-area {
+  text-align: center;
+  margin-bottom: 32px;
+
+  .icon-wrapper {
+    background: rgba(var(--ion-color-primary-rgb), 0.1);
+    width: 80px;
+    height: 80px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px auto;
+    
+    ion-icon {
+      font-size: 48px;
+    }
+  }
+
+  h2 {
+    color: #f4f5f8;
+    margin: 0;
+    font-weight: bold;
+    font-size: 24px;
+  }
+
+  p {
+    color: #aaaaaa;
+    margin-top: 8px;
+    font-size: 14px;
+  }
+}
+
+.login-card {
+  background: #2a2a2a;
+  border-radius: 16px;
+  border: 2px solid #050505;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+  margin: 0;
+}
+
+.custom-input {
+  --background: #333333;
+  --color: #ffffff;
+  --placeholder-color: #888888;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  --border-radius: 8px;
+  overflow: hidden;
+
+  ion-label {
+    color: #bbbbbb !important;
+    font-weight: 500;
+  }
+}
+
+ion-list {
+  background: transparent;
+}
+
+.login-button {
+  margin-top: 8px;
+  --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  font-weight: bold;
+}

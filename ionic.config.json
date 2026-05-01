@@ -1,0 +1,7 @@
+{
+  "name": "chamados-tecnicos",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

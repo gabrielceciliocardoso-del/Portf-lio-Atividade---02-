@@ -1,0 +1,121 @@
+<ion-header>
+  <ion-toolbar color="dark">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/menu"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Dashboard</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+
+  <h2 style="color: #f4f5f8; font-size: 1.2em; margin-left: 16px; margin-top: 16px; margin-bottom: 16px; font-weight: bold;">Por Status</h2>
+
+  <!-- Total -->
+  <ion-card class="dashboard-card total-card">
+    <ion-card-content>
+      <div class="dashboard-row">
+        <div class="dashboard-icon">
+          <ion-icon name="documents-outline" color="primary"></ion-icon>
+        </div>
+        <div class="dashboard-info">
+          <span class="dashboard-label">Total de Chamados</span>
+          <span class="dashboard-value">{{ totalChamados }}</span>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Abertos -->
+  <ion-card class="dashboard-card aberto-card">
+    <ion-card-content>
+      <div class="dashboard-row">
+        <div class="dashboard-icon">
+          <ion-icon name="alert-circle-outline" color="primary"></ion-icon>
+        </div>
+        <div class="dashboard-info">
+          <span class="dashboard-label">Abertos</span>
+          <span class="dashboard-value color-aberto">{{ abertos }}</span>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Em Andamento -->
+  <ion-card class="dashboard-card andamento-card">
+    <ion-card-content>
+      <div class="dashboard-row">
+        <div class="dashboard-icon">
+          <ion-icon name="time-outline" color="warning"></ion-icon>
+        </div>
+        <div class="dashboard-info">
+          <span class="dashboard-label">Em Andamento</span>
+          <span class="dashboard-value color-andamento">{{ emAndamento }}</span>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Finalizados -->
+  <ion-card class="dashboard-card finalizado-card">
+    <ion-card-content>
+      <div class="dashboard-row">
+        <div class="dashboard-icon">
+          <ion-icon name="checkmark-circle-outline" color="success"></ion-icon>
+        </div>
+        <div class="dashboard-info">
+          <span class="dashboard-label">Finalizados</span>
+          <span class="dashboard-value color-finalizado">{{ finalizados }}</span>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <h2 style="color: #f4f5f8; font-size: 1.2em; margin-left: 16px; margin-top: 32px; margin-bottom: 16px; font-weight: bold;">Por Prioridade</h2>
+
+  <!-- Alta -->
+  <ion-card class="dashboard-card alta-card">
+    <ion-card-content>
+      <div class="dashboard-row">
+        <div class="dashboard-icon">
+          <ion-icon name="arrow-up-circle-outline" color="danger"></ion-icon>
+        </div>
+        <div class="dashboard-info">
+          <span class="dashboard-label">Prioridade Alta</span>
+          <span class="dashboard-value color-alta">{{ prioridadeAlta }}</span>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Média -->
+  <ion-card class="dashboard-card media-card">
+    <ion-card-content>
+      <div class="dashboard-row">
+        <div class="dashboard-icon">
+          <ion-icon name="remove-circle-outline" color="warning"></ion-icon>
+        </div>
+        <div class="dashboard-info">
+          <span class="dashboard-label">Prioridade Média</span>
+          <span class="dashboard-value color-media">{{ prioridadeMedia }}</span>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Baixa -->
+  <ion-card class="dashboard-card baixa-card">
+    <ion-card-content>
+      <div class="dashboard-row">
+        <div class="dashboard-icon">
+          <ion-icon name="arrow-down-circle-outline" color="success"></ion-icon>
+        </div>
+        <div class="dashboard-info">
+          <span class="dashboard-label">Prioridade Baixa</span>
+          <span class="dashboard-value color-baixa">{{ prioridadeBaixa }}</span>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+</ion-content>

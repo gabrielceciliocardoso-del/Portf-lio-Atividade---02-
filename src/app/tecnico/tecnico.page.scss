@@ -1,0 +1,40 @@
+ion-content {
+  --background: #1e1e1e;
+}
+
+.form-card {
+  background: #2a2a2a;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+  border: 2px solid #050505;
+  margin-top: 16px;
+
+  ion-card-title {
+    color: #f4f5f8 !important;
+  }
+}
+
+.custom-input {
+  --background: #333333;
+  --color: #ffffff;
+  --placeholder-color: #888888;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  --border-radius: 8px;
+  overflow: hidden;
+
+  ion-label {
+    color: #bbbbbb !important;
+    font-weight: 500;
+  }
+}
+
+ion-list {
+  background: transparent;
+}
+
+.save-button {
+  margin-top: 8px;
+  --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  font-weight: bold;
+}
